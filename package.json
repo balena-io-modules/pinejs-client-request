@@ -1,6 +1,6 @@
 {
   "name": "pinejs-client-request",
-  "version": "8.2.11",
+  "version": "8.2.12",
   "description": "This module provides a request backend for pinejs-client.",
   "type": "commonjs",
   "main": "request.js",
@@ -48,6 +48,6 @@
     ]
   },
   "versionist": {
-    "publishedAt": "2026-12-12T00:10:51.576Z"
+    "publishedAt": "2026-12-26T01:16:38.494Z"
   }
 }
